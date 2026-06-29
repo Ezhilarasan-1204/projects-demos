@@ -1,0 +1,297 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    color:#333;
+    line-height:1.6;
+}
+
+a{
+    text-decoration:none;
+    color:#0d6efd;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+/* ---------------- NAVIGATION ---------------- */
+
+.one{
+    background:#1b1b1b;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 0;
+}
+
+.sam{
+    color:#fff;
+    font-size:30px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    align-items:center;
+    gap:25px;
+}
+
+nav ul li{
+    color:white;
+    cursor:pointer;
+    font-size:15px;
+}
+
+nav ul li:hover{
+    color:#ffc107;
+}
+
+select{
+    padding:8px 10px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* ---------------- HERO IMAGE ---------------- */
+
+.two{
+    width:90%;
+    margin:30px auto;
+}
+
+.two img{
+    width:100%;
+    height:auto !important;
+    position:static !important;
+    border-radius:10px;
+}
+
+/* ---------------- ARTICLE ---------------- */
+
+.sd{
+    width:90%;
+    margin:auto;
+}
+
+.three{
+    background:white;
+    padding:40px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.three h2,
+.three h3,
+.three h4{
+    margin:20px 0;
+}
+
+.three p{
+    margin-bottom:20px;
+    text-align:justify;
+}
+
+.zara{
+    margin:30px 0;
+}
+
+.zara iframe{
+    width:100%;
+    height:600px;
+    border-radius:10px;
+}
+
+button{
+    margin-top:25px;
+    padding:15px 40px;
+    background:#0077ff;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:18px;
+    transition:.3s;
+}
+
+button:hover{
+    background:#0056c7;
+}
+
+/* ---------------- PREVIOUS NEXT ---------------- */
+
+.ramu{
+    width:90%;
+    margin:40px auto;
+    display:flex;
+    gap:20px;
+}
+
+.four,
+.five{
+    flex:1;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.we{
+    margin-bottom:10px;
+}
+
+/* ---------------- RELATED POSTS ---------------- */
+
+.nine{
+    width:90%;
+    margin:auto;
+}
+
+.raja{
+    background:white;
+    padding:35px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.kali{
+    display:flex;
+    gap:30px;
+    margin-top:30px;
+}
+
+.aand,
+.ezh{
+    flex:1;
+}
+
+.tom{
+    width:100%;
+    border-radius:8px;
+}
+
+.kk{
+    margin:15px 0;
+}
+
+.jk{
+    color:#0077ff;
+}
+
+/* ---------------- AD IMAGE ---------------- */
+
+.cam{
+    width:90%;
+    margin:40px auto;
+    text-align:center;
+}
+
+.fuu{
+    width:100%;
+    border-radius:10px;
+}
+
+/* ---------------- FOOTER ---------------- */
+
+.ish{
+    background:#1b1b1b;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:30px;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+
+@media(max-width:992px){
+
+nav{
+    flex-direction:column;
+    gap:20px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.kali{
+    flex-direction:column;
+}
+
+.ramu{
+    flex-direction:column;
+}
+
+.zara iframe{
+    height:450px;
+}
+
+}
+
+@media(max-width:768px){
+
+.sam{
+    font-size:22px;
+}
+
+nav ul{
+    flex-direction:column;
+    gap:15px;
+}
+
+.three{
+    padding:20px;
+}
+
+.three h2{
+    font-size:28px;
+}
+
+.zara iframe{
+    height:300px;
+}
+
+button{
+    width:100%;
+}
+
+}
+
+@media(max-width:480px){
+
+.three h2{
+    font-size:22px;
+}
+
+.three h3{
+    font-size:18px;
+}
+
+.three p{
+    font-size:14px;
+}
+
+.zara iframe{
+    height:220px;
+}
+
+}
